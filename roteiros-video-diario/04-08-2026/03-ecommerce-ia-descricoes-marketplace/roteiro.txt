@@ -1,0 +1,56 @@
+ROTEIRO — VÍDEO 3 (Pilar Negócio/Profissão) — 04/08/2026
+Nicho: E-COMMERCE / VENDEDOR DE MARKETPLACE (Mercado Livre, Shopee, Amazon)
+================================================================================
+
+TÍTULO/LEGENDA CURTA:
+Vendedor que responde 50 perguntas na mão no Mercado Livre tá perdendo venda pro que automatizou com IA
+
+--------------------------------------------------------------------------------
+GANCHO (0-3s) — frase literal exata:
+"Vendedor no Mercado Livre respondendo 50 perguntas por dia na mão enquanto o concorrente dele automatizou tudo com IA e tá focando só em logística — e os dois vendem o mesmo produto."
+
+--------------------------------------------------------------------------------
+CORPO — texto literal, fala a fala:
+
+[Fala 1]
+"O problema não é vender pouco. É gastar 3 horas do dia respondendo 'qual o prazo de entrega?', 'tem na cor preta?', 'aceita troca?' — perguntas que se repetem todo santo dia."
+
+[Fala 2]
+"E o pior: se você demora pra responder, o algoritmo do marketplace te penaliza. O comprador vai pro concorrente que respondeu em 2 minutos. Velocidade de resposta virou critério de ranqueamento."
+
+[Fala 3]
+"Hoje já dá pra resolver isso sem contratar equipe e sem gastar com ferramenta cara. Três coisas que qualquer vendedor de marketplace consegue fazer essa semana:"
+
+[Fala 4]
+"Primeiro: usar IA pra gerar respostas automáticas padronizadas. Você junta as 20 perguntas que mais recebe, monta as respostas com IA, e configura no próprio painel do marketplace como resposta rápida. Em 30 minutos tá pronto."
+
+[Fala 5]
+"Segundo: usar IA pra escrever descrições de produto otimizadas. Joga a foto ou as especificações do produto, pede uma descrição com palavras-chave que o comprador pesquisa. A IA monta título, bullet points e descrição completa em segundos — otimizado pra SEO do marketplace."
+
+[Fala 6]
+"Terceiro: usar IA pra montar variações de anúncio. Se você vende o mesmo produto em cores ou tamanhos diferentes, a IA duplica e adapta a descrição pra cada variação sem você copiar e colar na mão."
+
+[Fala 7]
+"O resultado é simples: você para de gastar 3 horas com operacional repetitivo e usa esse tempo pra negociar com fornecedor, melhorar preço, expandir catálogo — o que realmente faz o faturamento crescer."
+
+--------------------------------------------------------------------------------
+CTA — frase literal + palavra-gatilho entre colchetes + tipo:
+"Comenta LOJA aqui embaixo que eu te mando o passo a passo pra configurar essas três automações no seu marketplace essa semana." (palavra-gatilho: [LOJA] — fluxo de isca/lead, conteúdo enviado no Direct após follow-gate)
+
+--------------------------------------------------------------------------------
+COMO GRAVAR:
+- Selfie, câmera frontal, sozinho.
+- Duração alvo: 45-55 segundos.
+- Tom: direto e provocador no gancho ("50 perguntas na mão" gera identificação imediata), fluido e prático no corpo, close confiante no CTA.
+- Mesmo setup de luz/enquadramento dos outros vídeos do dia.
+
+--------------------------------------------------------------------------------
+TEXTO NA TELA (literal, timing exato):
+0s-4s: "VENDEDOR: 50 PERGUNTAS/DIA NA MÃO"
+5s-9s: "Concorrente automatizou com IA"
+10s-14s: "Demora pra responder = algoritmo te penaliza"
+15s-19s: "3 automações pra essa semana:"
+20s-25s: "1️⃣ Respostas automáticas padronizadas"
+26s-31s: "2️⃣ Descrições de produto otimizadas com IA"
+32s-38s: "3️⃣ Variações de anúncio duplicadas com IA"
+39s-45s: "Comenta LOJA 👇"

@@ -1,0 +1,59 @@
+ROTEIRO — VÍDEO 2 (Pilar Negócio/Profissão) — 04/08/2026
+Nicho: PERSONAL TRAINER / ACADEMIA
+================================================================================
+
+TÍTULO/LEGENDA CURTA:
+Personal que monta treino em 2h tá perdendo aluno pro que monta em 10 minutos com IA (e cobra o mesmo)
+
+--------------------------------------------------------------------------------
+GANCHO (0-3s) — frase literal exata:
+"Personal trainer gastando 2 horas montando planilha de treino na mão enquanto o concorrente dele monta treino personalizado em 10 minutos com IA — e os dois cobram o mesmo valor da consultoria."
+
+--------------------------------------------------------------------------------
+CORPO — texto literal, fala a fala:
+
+[Fala 1]
+"Não é que o treino feito com IA é melhor. É que o personal que usa IA pra montar a base consegue atender mais alunos, personalizar mais rápido e gastar o tempo dele no que realmente importa: acompanhar execução e ajustar ao vivo."
+
+[Fala 2]
+"O fluxo é simples: o aluno preenche uma anamnese — idade, objetivo, lesões, frequência, equipamentos disponíveis. O personal joga isso numa IA e em minutos tem uma periodização completa de base."
+
+[Fala 3]
+"Aí ele revisa, ajusta o que conhece do aluno, troca um exercício ou outro com base na experiência dele — e entrega. Tempo total: 10, 15 minutos no máximo. Antes eram 2 horas por aluno novo."
+
+[Fala 4]
+"Três coisas que qualquer personal ou estúdio pequeno já consegue fazer essa semana:"
+
+[Fala 5]
+"Primeiro: usar IA pra gerar a periodização de treino a partir da anamnese. Você digita as informações do aluno em texto corrido, pede o plano semanal, e a IA monta. Você revisa e entrega."
+
+[Fala 6]
+"Segundo: usar IA pra montar plano alimentar de base. Não substitui nutricionista — mas pra personal que dá orientação geral de alimentação dentro do permitido, a IA monta a estrutura e você ajusta."
+
+[Fala 7]
+"Terceiro: usar IA pra responder dúvidas de aluno fora do horário. Perguntas tipo 'posso substituir agachamento por leg press?', 'quantas séries se eu só tiver 30 minutos?' — a IA responde com base no treino daquele aluno e você valida depois."
+
+[Fala 8]
+"O resultado não é atender pior. É atender mais gente com a mesma qualidade, sem virar escravo de planilha."
+
+--------------------------------------------------------------------------------
+CTA — frase literal + palavra-gatilho entre colchetes + tipo:
+"Comenta TREINO aqui embaixo que eu te mando o passo a passo pra configurar isso na sua rotina de personal essa semana." (palavra-gatilho: [TREINO] — fluxo de isca/lead, conteúdo enviado no Direct após follow-gate)
+
+--------------------------------------------------------------------------------
+COMO GRAVAR:
+- Selfie, câmera frontal, sozinho.
+- Duração alvo: 50-60 segundos.
+- Tom: direto e provocador no gancho ("2 horas vs 10 minutos" bate forte), mais prático e fluido nas falas 4-8, close confiante no CTA.
+- Mesmo setup de luz/enquadramento dos outros vídeos do dia.
+
+--------------------------------------------------------------------------------
+TEXTO NA TELA (literal, timing exato):
+0s-4s: "PERSONAL: 2H PRA MONTAR TREINO NA MÃO"
+5s-9s: "Concorrente monta em 10min com IA"
+10s-14s: "IA monta a base, personal revisa e entrega"
+15s-20s: "3 usos práticos essa semana:"
+21s-26s: "1️⃣ Periodização de treino via IA"
+27s-32s: "2️⃣ Plano alimentar de base"
+33s-39s: "3️⃣ Respostas automáticas de dúvidas do aluno"
+40s-46s: "Comenta TREINO 👇"

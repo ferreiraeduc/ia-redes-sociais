@@ -1,0 +1,13 @@
+ÍNDICE DE PALAVRAS-GATILHO
+================================================================================
+Cada roteiro de vídeo tem uma palavra-gatilho única. Quando um seguidor comenta
+essa palavra no post, o fluxo correspondente no Direct dispara (ver scripts.json).
+
+Formato de cada linha:
+DD-MM-AAAA | POST-XX-tema | [PALAVRA-GATILHO]
+
+--------------------------------------------------------------------------------
+01-08-2026 | POST-02-corretor-imoveis-ia-leads | [IMOVEL]
+04-08-2026 | POST-01-advogado-ia-triagem-contratos | [ADVOGADO]
+04-08-2026 | POST-02-personal-trainer-ia-treinos | [TREINO]
+04-08-2026 | POST-03-ecommerce-ia-descricoes-marketplace | [LOJA]

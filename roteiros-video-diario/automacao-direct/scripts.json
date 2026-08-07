@@ -1,0 +1,65 @@
+{
+  "versao": "0.4",
+  "descricao": "Banco de dados único de fluxos de Direct. Cada entrada = 1 post/vídeo. Quando o seguidor comenta a palavra-gatilho, o Direct dispara conforme as DMs aqui.",
+  "configuracao_geral": {
+    "perfil": "@ruanferreira.ia",
+    "follow_gate_ativo": true,
+    "passos_do_fluxo": [
+      "Etapa 1: confirmação de follow (DM automática após o comentário) — frase ÚNICA e genérica, igual pra todos os posts",
+      "Etapa 2 (se confirmou follow): liberação do conteúdo principal — específica do nicho do vídeo",
+      "Etapa 3 (opcional, se configurada): follow-up puxando pra Ferreira Mídia IA"
+    ],
+    "dm_generica_etapa_1": "Fala! Te mandei o conteúdo desse post aqui no Direct. Antes de eu liberar, só confirma que já segue @ruanferreira.ia — é o que mantém esse conteúdo gratuito rodando 🙏",
+    "botao_sugerido_etapa_1": "Estou seguindo"
+  },
+  "scripts": {
+    "01-imoveis": {
+      "post": "01-08-2026 / 02-corretor-imoveis-ia-leads",
+      "palavra_gatilho": "IMOVEL",
+      "tipo": "isca-lead",
+      "dms": {
+        "etapa_2_conteudo_principal": {
+          "canal": "Direct (após confirmar follow)",
+          "mensagem_literal": "Bora lá! As 3 automações do vídeo, explicadas pra você montar essa semana:\n\n1. Atendimento automático 24h no WhatsApp com qualificação — tenha um número de WhatsApp Business conectado a um agente de IA que já pergunta bairro, faixa de preço e tipo de imóvel assim que o lead manda mensagem, a qualquer hora do dia.\n\n2. Agendamento automático de visita — a maioria dessas plataformas já integra agenda que mostra os horários livres do corretor direto na conversa, e o lead marca sozinho.\n\n3. Follow-up automático de lead frio — configure régua de mensagens automáticas pra quem visitou ou demonstrou interesse e sumiu (uma em 3 dias, outra em 7).\n\nDica: procure 'CRM imobiliário com IA' antes de montar peça por peça — geralmente sai mais barato contratar pacote pronto (muitos têm teste grátis)."
+        }
+      },
+      "status": "conteúdo principal preenchido"
+    },
+    "02-advogado": {
+      "post": "04-08-2026 / 01-advogado-ia-triagem-contratos",
+      "palavra_gatilho": "ADVOGADO",
+      "tipo": "isca-lead",
+      "dms": {
+        "etapa_2_conteudo_principal": {
+          "canal": "Direct (após confirmar follow)",
+          "mensagem_literal": "Aqui vai o passo a passo pra você usar IA na sua advocacia essa semana — sem virar programador, sem ferramenta cara:\n\n1. Resumo executivo de contrato — pega o contrato do cliente (PDF ou texto), joga numa IA generativa (pode ser ChatGPT, Claude ou qualquer outra) e pede: 'liste as partes, prazos, obrigações de cada lado, cláusulas fora do padrão e riscos'. Em 5 minutos você tem a primeira passada que antes levava 2-4 horas de leitura.\n\n2. Comparar cláusulas com modelo padrão — se a sua banca tem um contrato modelo (locação, prestação de serviço, etc.), joga o contrato novo e o modelo na mesma conversa e pede: 'o que está diferente do modelo? liste apenas as divergências'. Isso é revisão de risco em escala sem ler página por página.\n\n3. Rascunho de petições repetitivas — pra petições iniciais de causas que se repetem (pedido de prazo, contestação padrão, minutas simples), dê o contexto do caso e peça o rascunho. O advogado revisa, ajusta a linguagem técnica e assina. Não parte do zero toda vez.\n\nDica: comece pelo item 1 (resumo de contrato) — é o mais rápido de testar e o que dá resultado imediato. Se quiser uma lista de ferramentas específicas pra jurídico, me chama aqui no Direct que eu indico."
+        }
+      },
+      "status": "conteúdo principal preenchido"
+    },
+    "03-personal": {
+      "post": "04-08-2026 / 02-personal-trainer-ia-treinos",
+      "palavra_gatilho": "TREINO",
+      "tipo": "isca-lead",
+      "dms": {
+        "etapa_2_conteudo_principal": {
+          "canal": "Direct (após confirmar follow)",
+          "mensagem_literal": "Aqui vai o passo a passo pra você usar IA na sua rotina de personal essa semana — sem virar técnico, sem pagar ferramenta:\n\n1. Periodização de treino via IA — pega a anamnese do aluno (idade, objetivo, lesões, frequência semanal, equipamentos disponíveis), joga numa IA generativa e pede: 'monte um plano de treino semanal de 4 dias com progressão para esse perfil'. Em 5-10 minutos você tem a estrutura completa. Aí revisa, troca exercício que não faz sentido pro aluno, e entrega. Antes eram 1-2 horas por aluno novo.\n\n2. Plano alimentar de base — pra personal que dá orientação geral de alimentação (dentro do permitido pelo CREF), joga o perfil do aluno e pede: 'monte uma sugestão de cardápio semanal com X calorias, priorizando proteína, sem alimento Y'. A IA monta a estrutura, você ajusta. Não substitui nutricionista, mas resolve a orientação básica que o aluno pede.\n\n3. Respostas automáticas de dúvidas — configure uma IA pra responder dúvidas do aluno fora do horário de treino. Perguntas tipo 'posso trocar agachamento por leg press?', 'se eu só tiver 30 minutos, faço o quê?'. A IA responde com base no treino daquele aluno e você valida depois. O aluno não fica no vácuo e você não vira escravo do WhatsApp.\n\nDica: comece pelo item 1 (periodização) — é onde você ganha mais tempo imediato. Qualquer IA generativa gratuita já resolve. Me chama no Direct se quiser que eu te mostre o prompt exato que uso."
+        }
+      },
+      "status": "conteúdo principal preenchido"
+    },
+    "04-ecommerce": {
+      "post": "04-08-2026 / 03-ecommerce-ia-descricoes-marketplace",
+      "palavra_gatilho": "LOJA",
+      "tipo": "isca-lead",
+      "dms": {
+        "etapa_2_conteudo_principal": {
+          "canal": "Direct (após confirmar follow)",
+          "mensagem_literal": "Aqui vai o passo a passo pra automatizar seu marketplace com IA essa semana — sem ferramenta paga, sem programação:\n\n1. Respostas automáticas padronizadas — junte as 20 perguntas que você mais recebe (prazo, cor, tamanho, troca, garantia). Joga numa IA e pede: 'reescreva cada resposta de forma completa, educada e que antecipe a próxima dúvida do comprador'. Configure como resposta rápida no painel do Mercado Livre/Shopee. Em 30 minutos tá pronto e você nunca mais digita a mesma resposta.\n\n2. Descrições de produto otimizadas — pega a foto ou as especificações do produto e joga na IA: 'escreva título com até 60 caracteres usando palavras que o comprador pesquisa, 5 bullet points com benefícios, e descrição completa com especificações técnicas'. A IA monta tudo otimizado pra SEO do marketplace em segundos.\n\n3. Variações de anúncio — se você vende o mesmo produto em cores, tamanhos ou kits diferentes, joga a descrição original e pede: 'adapte pra cor preta / tamanho G / kit com 3 unidades'. A IA duplica e ajusta sem você copiar e colar na mão. Cada variação fica com descrição própria e otimizada.\n\nDica: comece pelo item 2 (descrições) — é o que mais impacta venda porque melhora o ranqueamento dentro do marketplace. Se quiser, me chama no Direct que te mostro o prompt exato que monta descrição pro Mercado Livre."
+        }
+      },
+      "status": "conteúdo principal preenchido"
+    }
+  }
+}

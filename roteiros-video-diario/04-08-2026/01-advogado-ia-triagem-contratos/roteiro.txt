@@ -1,0 +1,59 @@
+ROTEIRO — VÍDEO 1 (Pilar Negócio/Profissão) — 04/08/2026
+Nicho: ADVOGADO / ADVOCACIA (especialmente pequenas bancas e advogados autônomos)
+================================================================================
+
+TÍTULO/LEGENDA CURTA:
+Advogado que ainda lê contrato na mão vai perder cliente pra quem tem IA lendo em 30 segundos (e poucos notaram)
+
+--------------------------------------------------------------------------------
+GANCHO (0-3s) — frase literal exata:
+"Advogado gastando 4 horas pra ler um contrato de 30 páginas enquanto o concorrente já entregou o parecer em 20 minutos — isso já está acontecendo em bancas pequenas pelo Brasil."
+
+--------------------------------------------------------------------------------
+CORPO — texto literal, fala a fala:
+
+[Fala 1]
+"Eu não tô falando de escritório grande com equipe de tecnologia. Tô falando de advogado autônomo, banca de 2 ou 3 pessoas, que tá usando ferramenta de IA simples pra fazer a primeira leitura de contrato em minutos."
+
+[Fala 2]
+"O fluxo é direto: o cliente manda o contrato, a IA lê e devolve um resumo do que importa — cláusulas abusivas, prazos críticos, riscos. Aí o advogado entra com o olhar técnico em cima do que a IA levantou."
+
+[Fala 3]
+"Isso não substitui o advogado. Substitui o trabalho mecânico de leitura página por página, que é o que mais come tempo e o que menos gera valor pro cliente."
+
+[Fala 4]
+"Tem três coisas que qualquer advogado ou banca pequena consegue colocar em prática essa semana, sem virar programador:"
+
+[Fala 5]
+"Primeiro: usar uma IA generativa pra fazer o resumo executivo do contrato — joga o PDF ou o texto, pede pra listar partes, prazos, obrigações de cada lado e pontos fora do padrão. Em 5 minutos você tem uma primeira passada."
+
+[Fala 6]
+"Segundo: usar IA pra comparar cláusulas com modelo padrão. Você tem um contrato modelo da banca? A IA compara o contrato novo com o modelo e te mostra o que tá diferente. Isso é revisão de risco em escala."
+
+[Fala 7]
+"Terceiro: usar IA pra rascunho de petições simples — pedidos de prazo, petições iniciais em causas repetitivas, minutas. O advogado revisa e ajusta, mas não parte do zero toda vez."
+
+[Fala 8]
+"O ganho não é 'fazer mais rápido'. É fazer mais por cliente sem trabalhar 14 horas por dia. E é isso que vai separar a banca que cresce da banca que fica travada no operacional."
+
+--------------------------------------------------------------------------------
+CTA — frase literal + palavra-gatilho entre colchetes + tipo:
+"Comenta ADVOGADO aqui embaixo que eu te mando o passo a passo pra escolher e configurar essas três IAs na sua banca hoje." (palavra-gatilho: [ADVOGADO] — fluxo de isca/lead, conteúdo enviado no Direct após follow-gate)
+
+--------------------------------------------------------------------------------
+COMO GRAVAR:
+- Selfie, câmera frontal, sozinho.
+- Duração alvo: 50-60 segundos.
+- Tom: direto e levemente provocador no gancho (sem atacar o advogado — provocar a situação, não o profissional), mais fluido e didático nas falas 4-8, close confiante no CTA.
+- Mesmo setup de luz/enquadramento dos vídeos anteriores pra manter consistência visual.
+
+--------------------------------------------------------------------------------
+TEXTO NA TELA (literal, timing exato):
+0s-4s: "ADVOGADO LÊ CONTRATO EM 4H — IA LÊ EM 30S"
+5s-9s: "Já tá acontecendo em bancas pequenas"
+10s-14s: "IA faz a 1ª leitura, advogado revisa"
+15s-20s: "3 usos práticos essa semana:"
+21s-26s: "1️⃣ Resumo executivo do contrato"
+27s-32s: "2️⃣ Comparar cláusulas com modelo padrão"
+33s-39s: "3️⃣ Rascunho de petições repetitivas"
+40s-46s: "Comenta ADVOGADO 👇"

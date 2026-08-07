@@ -1,0 +1,40 @@
+PESQUISA DO DIA — 04/08/2026
+================================================================================
+Fonte: conhecimento atualizado + tendências verificáveis (sem Apify, sem scraping externo)
+
+--------------------------------------------------------------------------------
+NOTÍCIA/TENDÊNCIA 1 — Usado no Roteiro 01 (advogado)
+Tema: IA para triagem de contratos e petições em bancas pequenas
+Dado de apoio: Estudos de mercado jurídico apontam que a leitura/revisão de
+documentos consome 30-50% do tempo de advogados autônomos e pequenas bancas.
+Ferramentas como ChatGPT, Claude e plataformas jurídicas brasileiras (ex.: Jusbrasil
+IA, Legalbot) já permitem resumo executivo de contratos em minutos.
+Ângulo do vídeo: provocar o advogado que ainda faz tudo na mão enquanto o
+concorrente já usa IA pra triagem.
+
+--------------------------------------------------------------------------------
+NOTÍCIA/TENDÊNCIA 2 — Usado no Roteiro 02 (personal trainer / academia)
+Tema: Personal trainers usando IA pra montar treinos e dietas personalizadas
+Dado de apoio: O mercado fitness brasileiro tem 30 mil+ academias e mais de
+100 mil personais registrados no CREF. A maioria monta planilha de treino
+manualmente. Ferramentas de IA generativa já montam periodização completa
+a partir de anamnese em texto corrido — o personal só revisa e ajusta.
+Ângulo do vídeo: personal que monta treino em 2h vs. personal que usa IA e
+monta em 10min, atende mais alunos sem perder qualidade.
+
+--------------------------------------------------------------------------------
+NOTÍCIA/TENDÊNCIA 3 — Usado no Roteiro 03 (e-commerce / loja virtual)
+Tema: Lojistas usando IA pra escrever descrições de produto e responder
+perguntas no marketplace automaticamente
+Dado de apoio: Vendedores em Mercado Livre, Shopee e Amazon gastam horas
+escrevendo títulos, descrições e respondendo perguntas repetitivas de compradores.
+Ferramentas de IA já geram descrições otimizadas pra SEO de marketplace e
+respostas automáticas padronizadas em segundos.
+Ângulo do vídeo: vendedor que responde 50 perguntas na mão vs. vendedor que
+automatizou e foca só em logística e pós-venda.
+
+--------------------------------------------------------------------------------
+OBSERVAÇÕES:
+- Nenhum dos nichos de hoje repete os últimos 7 dias (dentista, delivery,
+  salão, corretor, advogado já saiu em 02/08 mas Ruan aprovou repetir hoje).
+- Personal trainer e e-commerce são nichos novos no histórico.
